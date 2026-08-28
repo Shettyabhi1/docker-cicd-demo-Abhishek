@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,35 +16,29 @@
     }
 
     body {
-      background: linear-gradient(
-        135deg,
-        #0f172a,
-        #1e1b4b,
-        #312e81
-      );
+      background: linear-gradient(135deg, #020617, #172554, #312e81);
       color: white;
-      min-height: 100vh;
     }
 
     /* Navigation */
 
     nav {
-      background: rgba(15, 23, 42, 0.95);
+      background: rgba(2, 6, 23, 0.95);
       padding: 20px 10%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
     }
 
     .logo {
       font-size: 28px;
       font-weight: bold;
-      color: #a78bfa;
+      color: #60a5fa;
     }
 
     .logo span {
-      color: #fbbf24;
+      color: #facc15;
     }
 
     nav ul {
@@ -61,9 +54,8 @@
     }
 
     nav a:hover {
-      color: #a78bfa;
+      color: #60a5fa;
     }
-
 
     /* Hero Section */
 
@@ -72,13 +64,7 @@
       display: flex;
       align-items: center;
       padding: 80px 10%;
-
-      background: linear-gradient(
-        135deg,
-        #0f172a,
-        #1e3a8a,
-        #4f46e5
-      );
+      background: linear-gradient(135deg, #020617, #1e3a8a, #312e81);
     }
 
     .hero-content {
@@ -93,7 +79,7 @@
     }
 
     .hero h1 span {
-      color: #a78bfa;
+      color: #60a5fa;
     }
 
     .hero p {
@@ -105,7 +91,7 @@
     .btn {
       display: inline-block;
       margin-top: 30px;
-      background: #8b5cf6;
+      background: #2563eb;
       color: white;
       padding: 15px 30px;
       border-radius: 8px;
@@ -115,22 +101,16 @@
     }
 
     .btn:hover {
-      background: #7c3aed;
+      background: #1d4ed8;
       transform: translateY(-3px);
     }
-
 
     /* Courses Section */
 
     .courses {
       padding: 90px 10%;
       text-align: center;
-
-      background: linear-gradient(
-        135deg,
-        #111827,
-        #1e1b4b
-      );
+      background: linear-gradient(135deg, #0f172a, #1e1b4b);
     }
 
     .courses h2 {
@@ -141,27 +121,17 @@
 
     .course-grid {
       display: grid;
-      grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 25px;
     }
 
     .course {
-      background: #1e293b;
-
+      background: rgba(30, 41, 59, 0.9);
       padding: 30px;
-
       border-radius: 15px;
-
       text-align: left;
-
-      box-shadow:
-        0 5px 20px rgba(0,0,0,0.3);
-
-      border-top:
-        5px solid #8b5cf6;
-
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+      border-top: 5px solid #3b82f6;
       transition: 0.3s;
     }
 
@@ -177,7 +147,7 @@
 
     .course h3 {
       margin-bottom: 12px;
-      color: #ffffff;
+      color: white;
     }
 
     .course p {
@@ -188,30 +158,21 @@
     .course a {
       display: inline-block;
       margin-top: 20px;
-      color: #a78bfa;
+      color: #60a5fa;
       font-weight: bold;
       text-decoration: none;
     }
 
     .course a:hover {
-      color: #fbbf24;
+      color: #facc15;
     }
 
-
-    /* Call To Action */
+    /* CTA Section */
 
     .cta {
-
-      background: linear-gradient(
-        135deg,
-        #7c3aed,
-        #4338ca
-      );
-
+      background: linear-gradient(135deg, #1d4ed8, #312e81);
       color: white;
-
       text-align: center;
-
       padding: 90px 20px;
     }
 
@@ -221,36 +182,31 @@
     }
 
     .cta p {
-      color: #e0e7ff;
+      color: #dbeafe;
       font-size: 18px;
     }
 
     .cta .btn {
-      background: #fbbf24;
-      color: #1e293b;
+      background: #facc15;
+      color: #172554;
     }
 
     .cta .btn:hover {
-      background: #f59e0b;
+      background: #eab308;
     }
-
 
     /* Footer */
 
     footer {
       background: #020617;
-
       color: #94a3b8;
-
       text-align: center;
-
       padding: 30px;
     }
 
-
     /* Mobile Responsive */
 
-    @media(max-width: 700px) {
+    @media (max-width: 700px) {
 
       nav ul {
         display: none;
@@ -275,54 +231,25 @@
       .cta h2 {
         font-size: 32px;
       }
-
     }
 
   </style>
-
 </head>
-
 
 <body>
 
-
-  <!-- Navigation -->
-
   <nav>
-
-    <div class="logo">
-      Skill<span>Up</span>
-    </div>
-
+    <div class="logo">Skill<span>Up</span></div>
 
     <ul>
-
-      <li>
-        <a href="#">Home</a>
-      </li>
-
-      <li>
-        <a href="#courses">Courses</a>
-      </li>
-
-      <li>
-        <a href="#">Instructors</a>
-      </li>
-
-      <li>
-        <a href="#">Contact</a>
-      </li>
-
+      <li><a href="#">Home</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#">Instructors</a></li>
+      <li><a href="#">Contact</a></li>
     </ul>
-
   </nav>
 
-
-
-  <!-- Hero Section -->
-
   <section class="hero">
-
     <div class="hero-content">
 
       <h1>
@@ -330,146 +257,67 @@
         <span>Lead Tomorrow.</span>
       </h1>
 
-
       <p>
         Upgrade your skills with practical courses in technology,
         programming, cloud computing, and DevOps.
       </p>
 
-
-      <a href="#courses" class="btn">
-        Explore Courses →
-      </a>
+      <a href="#courses" class="btn">Explore Courses →</a>
 
     </div>
-
   </section>
-
-
-
-  <!-- Courses Section -->
 
   <section class="courses" id="courses">
 
     <h2>Popular Courses</h2>
 
-
     <div class="course-grid">
 
-
-      <!-- Course 1 -->
-
       <div class="course">
-
-        <div class="icon">
-          💻
-        </div>
-
-        <h3>
-          Web Development
-        </h3>
-
+        <div class="icon">💻</div>
+        <h3>Web Development</h3>
         <p>
-          Learn HTML, CSS, JavaScript,
-          and modern web development.
+          Learn HTML, CSS, JavaScript, and modern web development.
         </p>
-
-        <a href="#">
-          Start Learning →
-        </a>
-
+        <a href="#">Start Learning →</a>
       </div>
 
-
-
-      <!-- Course 2 -->
-
       <div class="course">
-
-        <div class="icon">
-          ☁️
-        </div>
-
-        <h3>
-          Cloud Computing
-        </h3>
-
+        <div class="icon">☁️</div>
+        <h3>Cloud Computing</h3>
         <p>
-          Learn cloud infrastructure and
-          services used by modern companies.
+          Learn cloud infrastructure and services used by modern companies.
         </p>
-
-        <a href="#">
-          Start Learning →
-        </a>
-
+        <a href="#">Start Learning →</a>
       </div>
 
-
-
-      <!-- Course 3 -->
-
       <div class="course">
-
-        <div class="icon">
-          ⚙️
-        </div>
-
-        <h3>
-          DevOps Engineering
-        </h3>
-
+        <div class="icon">⚙️</div>
+        <h3>DevOps Engineering</h3>
         <p>
-          Learn CI/CD, Docker, Kubernetes,
-          automation, and deployment.
+          Learn CI/CD, Docker, Kubernetes, automation, and deployment.
         </p>
-
-        <a href="#">
-          Start Learning →
-        </a>
-
+        <a href="#">Start Learning →</a>
       </div>
-
 
     </div>
-
   </section>
-
-
-
-  <!-- Call To Action -->
 
   <section class="cta">
 
-    <h2>
-      Start Your Learning Journey Today
-    </h2>
-
+    <h2>Start Your Learning Journey Today</h2>
 
     <p>
-      Learn new skills and build your
-      future with SkillUp Academy.
+      Learn new skills and build your future with SkillUp Academy.
     </p>
 
-
-    <a href="#courses" class="btn">
-      Browse Courses
-    </a>
+    <a href="#courses" class="btn">Browse Courses</a>
 
   </section>
 
-
-
-  <!-- Footer -->
-
   <footer>
-
-    © 2026 SkillUp Academy |
-    Learn. Build. Grow.
-
+    © 2026 SkillUp Academy | Learn. Build. Grow.
   </footer>
 
-
 </body>
-
 </html>
