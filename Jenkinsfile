@@ -14,7 +14,7 @@ pipeline {
                 echo 'Cloning source code...'
 
                 git branch: 'main',
-                    url: 'https://github.com/Shettyabhi1/bvocdevopworkshop.git'
+                    url: 'https://github.com/Shettyabhi1/docker-cicd-demo-Abhishek.git'
             }
         }
 
